@@ -1,0 +1,13 @@
+﻿Date	Time	Severity	PID	TID	Function	Message
+15-02-2026	15:09:43.281	 INFO	 25808	 27280	DllMain	"DLL_PROCESS_ATTACH Sun Apr 27 14:47:17 2025 11.4.2500.28"
+15-02-2026	15:09:43.282	 INFO	 25808	 25784	LateInitialization	"Intialization..."
+15-02-2026	15:09:43.282	 INFO	 25808	 25784	LateInitialization	"Exe = C:\Users\terann\AppData\Local\Programs\Git\usr\bin\bash.exe"
+15-02-2026	15:09:43.283	 INFO	 25808	 25784	LateInitialization	"IsExplorer = 0"
+15-02-2026	15:09:43.283	 INFO	 25808	 25784	Edlp::Path::InitializeExcludedPathPatterns	"Windows drive = C:"
+15-02-2026	15:09:43.283	 INFO	 25808	 25784	LateInitialization	"Intialization finished"
+15-02-2026	15:09:57.603	 INFO	 23220	 26724	DllMain	"DLL_PROCESS_ATTACH Sun Apr 27 14:47:17 2025 11.4.2500.28"
+15-02-2026	15:09:57.615	 INFO	 23220	 25888	LateInitialization	"Intialization..."
+15-02-2026	15:09:57.616	 INFO	 23220	 25888	LateInitialization	"Exe = C:\Users\terann\AppData\Local\Programs\Git\usr\bin\bash.exe"
+15-02-2026	15:09:57.616	 INFO	 23220	 25888	LateInitialization	"IsExplorer = 0"
+15-02-2026	15:09:57.616	 INFO	 23220	 25888	Edlp::Path::InitializeExcludedPathPatterns	"Windows drive = C:"
+15-02-2026	15:09:57.617	 INFO	 23220	 25888	LateInitialization	"Intialization finished"
